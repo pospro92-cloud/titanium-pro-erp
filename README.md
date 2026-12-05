@@ -24,7 +24,7 @@ Titanium Accountant v5.0.0 is the most complete product in the line: a double-en
 
 Everything posts to the same ledger: invoices, vouchers, cheques, inventory, fixed assets, payroll, approvals and the financial statements.
 
-![Titanium Accountant dashboard](docs/titanium-accountant.png)
+![Titanium Accountant dashboard](docs/1-titanium-accountant-redacted.png)
 
 ### 1. Entry and documents
 
